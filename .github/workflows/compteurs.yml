@@ -1,0 +1,48 @@
+# Met à jour chaque jour le nombre d'abonnés affiché sur la page (compteurs.json).
+# Gratuit sur un dépôt public. Lancement manuel possible : onglet Actions → « Compteurs d'abonnés » → Run workflow
+# (ou bouton « Mettre à jour maintenant » dans Kennedy AI).
+name: Compteurs d'abonnés
+
+on:
+  schedule:
+    - cron: "23 5 * * *"   # tous les jours vers 6 h 23 (heure de Paris en hiver)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: compteurs
+  cancel-in-progress: false
+
+jobs:
+  maj:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Lire les compteurs
+        run: python3 .github/scripts/compteurs.py
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+
+      - name: Enregistrer compteurs.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add compteurs.json
+          if git diff --cached --quiet; then
+            echo "Rien de nouveau."
+          else
+            git commit -m "Compteurs d'abonnés mis à jour"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Republier la page
+        continue-on-error: true
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" > /dev/null
+        env:
+          GH_TOKEN: ${{ github.token }}
