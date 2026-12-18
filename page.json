@@ -1,0 +1,171 @@
+{
+  "profil": {
+    "nom": "Professeur Kennedy",
+    "accroche": "Des idées de business clés en mains 🔑",
+    "photo": "images/profil.png",
+    "titre_onglet": "Professeur Kennedy | Idées de business"
+  },
+  "bouton_abonnement": {
+    "visible": true,
+    "texte": "S'abonner",
+    "lien": "https://www.youtube.com/@ProfesseurKennedy?sub_confirmation=1"
+  },
+  "reseaux": [
+    {
+      "type": "tiktok",
+      "lien": "https://www.tiktok.com/@professeur.kennedy"
+    },
+    {
+      "type": "instagram",
+      "lien": "https://www.instagram.com/pr0fesseur.kennedy"
+    },
+    {
+      "type": "facebook",
+      "lien": "https://www.facebook.com/923309417529845"
+    },
+    {
+      "type": "youtube",
+      "lien": "https://www.youtube.com/@ProfesseurKennedy"
+    },
+    {
+      "type": "email",
+      "lien": "mailto:tiktokyfuwant@gmail.com"
+    }
+  ],
+  "compteurs_auto": {
+    "youtube_chaine_id": "UCuGhC0mUW8Ov-DWQtZV6NnQ",
+    "facebook_page_id": "923309417529845"
+  },
+  "statistiques": {
+    "url": "https://script.google.com/macros/s/AKfycbyaJITOgEdProi7M5EbDh3Sg_EBhjHk-7lHfa8Y1kusLfqMy1zHlM5O72tSiibxElu1/exec"
+  },
+  "theme": {
+    "couleur_haut": "#0a2a55",
+    "couleur_centre": "#0b5cab",
+    "couleur_bas": "#04193a",
+    "couleur_bouton": "#19e68c",
+    "texte_bouton": "#0b1a2e"
+  },
+  "blocs": [
+    {
+      "type": "capture",
+      "visible": true,
+      "animation": "",
+      "image": "",
+      "titre": "Reçois 5 produits innovants gratuitement",
+      "description": "Découvre 5 produits innovants, leurs fournisseurs et des idées pour les commercialiser. Reçois ton aperçu gratuit directement par email.",
+      "champ_prenom": "Prénom",
+      "champ_email": "E-mail",
+      "bouton": "Recevoir mon extrait gratuit",
+      "consentement": "En t'inscrivant, tu acceptes de recevoir mes e-mails (guide, idées de business, offres). Désinscription en 1 clic à tout moment.",
+      "message_succes": "Merci pour ton inscription !\n\nTon aperçu gratuit de 5 produits innovants arrive directement dans ta boîte mail.\n\nPense à vérifier tes courriers indésirables si tu ne le reçois pas.",
+      "redirection": "",
+      "fichier_offert": "",
+      "email_objet": "Voici tes 5 produits innovants gratuits !",
+      "email_titre": "Voici ton aperçu gratuit !",
+      "email_texte": "Merci de t'être inscrit pour découvrir les produits innovants !\nComme promis, voici ton aperçu gratuit avec 5 produits, leurs fournisseurs et des idées pour les commercialiser.",
+      "email_bouton_pdf": "Télécharger mon aperçu gratuit",
+      "email_texte_offre": "Tu souhaites découvrir davantage de produits innovants, leurs fournisseurs et des idées de business ?\nRetrouve mon guide complet ici :",
+      "email_bouton_offre": "Découvrir le guide des produits innovants",
+      "email_lien_offre": "https://shop.beacons.ai/professeurkennedy/80a53225-5091-404c-ad71-737702aa3d01",
+      "email_bouton_final": "Télécharger mon guide gratuit"
+    },
+    {
+      "type": "titre",
+      "visible": true,
+      "texte": "Produits innovants • Idées de business",
+      "animation": ""
+    },
+    {
+      "type": "produit",
+      "visible": true,
+      "image": "images/guide-produits-innovants.webp",
+      "titre": "Le Guide des produits innovants",
+      "sous_titre": "Fournisseurs / Prix / Modèles / Bénéfices",
+      "bouton": "Découvrir",
+      "lien": "https://shop.beacons.ai/professeurkennedy/80a53225-5091-404c-ad71-737702aa3d01",
+      "animation": ""
+    },
+    {
+      "type": "produit",
+      "visible": true,
+      "image": "images/30-business.webp",
+      "titre": "30 business à lancer avec moins de 100 €",
+      "sous_titre": "Idées / Lancement / Petit budget",
+      "bouton": "Découvrir",
+      "lien": "https://shop.beacons.ai/professeurkennedy/f4ea7e48-9f07-47ce-a923-d93c90eaedf8",
+      "animation": ""
+    },
+    {
+      "type": "titre",
+      "visible": true,
+      "texte": "⬇️ Ma dernière vidéo ⬇️",
+      "animation": ""
+    },
+    {
+      "type": "video",
+      "visible": true,
+      "animation": "gonfle",
+      "lien": "https://www.youtube.com/watch?v=EQVIlEEDdHk"
+    },
+    {
+      "type": "titre",
+      "visible": true,
+      "texte": "🚀 Deviens entrepreneur 🚀",
+      "animation": ""
+    },
+    {
+      "type": "lien",
+      "visible": true,
+      "titre": "Instagram",
+      "icone": "instagram",
+      "image": "",
+      "lien": "https://www.instagram.com/pr0fesseur.kennedy",
+      "animation": ""
+    },
+    {
+      "type": "lien",
+      "visible": true,
+      "titre": "La Première Brique | Investir dans le crowdfunding immobilier dès 1€",
+      "icone": "",
+      "image": "images/premiere-brique.webp",
+      "lien": "https://app.lapremierebrique.fr/fr/users/sign_up/V9U86M",
+      "animation": ""
+    },
+    {
+      "type": "compteurs",
+      "visible": true,
+      "elements": [
+        {
+          "type": "tiktok",
+          "nombre": "76.1k",
+          "lien": "https://www.tiktok.com/@professeur.kennedy"
+        },
+        {
+          "type": "instagram",
+          "nombre": "8.8k",
+          "lien": "https://www.instagram.com/pr0fesseur.kennedy"
+        },
+        {
+          "type": "facebook",
+          "nombre": "62.0k",
+          "lien": "https://www.facebook.com/923309417529845"
+        },
+        {
+          "type": "youtube",
+          "nombre": "26.9k",
+          "lien": "https://www.youtube.com/@ProfesseurKennedy"
+        }
+      ],
+      "animation": ""
+    },
+    {
+      "type": "contact",
+      "visible": false,
+      "titre": "Me contacter",
+      "formspree": "",
+      "email": "tiktokyfuwant@gmail.com",
+      "animation": ""
+    }
+  ]
+}
