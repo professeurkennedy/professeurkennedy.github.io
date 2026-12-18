@@ -60,7 +60,7 @@
       "consentement": "En t'inscrivant, tu acceptes de recevoir mes e-mails (guide, idées de business, offres). Désinscription en 1 clic à tout moment.",
       "message_succes": "Merci pour ton inscription !\n\nTon aperçu gratuit de 5 produits innovants arrive directement dans ta boîte mail.\n\nPense à vérifier tes courriers indésirables si tu ne le reçois pas.",
       "redirection": "",
-      "fichier_offert": "",
+      "fichier_offert": "fichiers/guide-gratuit-professeur-kennedy.pdf",
       "email_objet": "Voici tes 5 produits innovants gratuits !",
       "email_titre": "Voici ton aperçu gratuit !",
       "email_texte": "Merci de t'être inscrit pour découvrir les produits innovants !\nComme promis, voici ton aperçu gratuit avec 5 produits, leurs fournisseurs et des idées pour les commercialiser.",
