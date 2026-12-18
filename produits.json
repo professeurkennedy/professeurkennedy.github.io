@@ -1,0 +1,112 @@
+{
+  "vendeur": {
+    "nom": "professeurkennedy",
+    "photo": "images/profil.png",
+    "contact": "mailto:tiktokyfuwant@gmail.com",
+    "legal_nom": "FRANCE Yann",
+    "legal_statut": "Entrepreneur Individuel (micro-entreprise)",
+    "legal_siret": "90313240500015",
+    "legal_adresse": "2743 route du Grisard",
+    "legal_email": "tiktokyfuwant@gmail.com",
+    "legal_telephone": "",
+    "legal_tva": "",
+    "legal_mediateur": "CM2C – Centre de la médiation de la consommation des conciliateurs de justice, 49 rue de Ponthieu, 75008 Paris",
+    "legal_mediateur_site": "https://www.cm2c.net"
+  },
+  "produits": [
+    {
+      "id": "guide-produits-innovants",
+      "visible": true,
+      "bientot": false,
+      "titre": "Le Guide des produits innovants",
+      "prix": 9.9,
+      "prix_barre": 24.9,
+      "texte_reduction": "off",
+      "bouton": "Acheter maintenant",
+      "description": "**Obtiens mon Guide dès maintenant !**\n\n**LE GUIDE DES PRODUITS INNOVANTS**\n\n**Des idées de business clés en main**\n\nEt si ton prochain business se cachait dans un produit que tu n'as encore jamais envisagé ?\n\nChaque jour, de nouveaux produits apparaissent et répondent à des besoins parfois insoupçonnés. Certains peuvent devenir le point de départ d'une boutique en ligne, d'une activité de revente, d'un service ou d'un business destiné aux professionnels.\n\nMais encore faut-il savoir où trouver ces produits, identifier les fournisseurs et comprendre comment les commercialiser.\n\n*C'est exactement ce que tu vas découvrir dans ce guide.*\n\n**Ce que tu vas retrouver à l'intérieur**\n\nPour chaque produit présenté, découvre :\n\n**● Le concept :** comment fonctionne le produit et à quel besoin il répond.\n**● Les fournisseurs :** des sites et des pistes pour retrouver les fabricants ou vendeurs.\n**● Les prix :** des prix publics et des estimations d'achat en gros lorsque disponibles.\n**● Le potentiel commercial :** des exemples de prix de revente et de marges potentielles.\n**● Les idées de business :** plusieurs façons de commercialiser le produit ou de créer une activité autour.\n**● Les points de vigilance :** les coûts et les éléments à vérifier avant de te lancer.\n\n**Ce guide est fait pour toi si…**\n\n● Tu souhaites lancer un business en ligne.\n● Tu recherches des idées de produits à vendre.\n● Tu souhaites développer une activité complémentaire.\n● Tu veux découvrir des fournisseurs et des opportunités commerciales.\n● Tu souhaites entreprendre sans forcément inventer ton propre produit.\n\n**Ne pars pas de zéro : pars d'une opportunité.**\n\nTu n'as pas besoin de créer un produit révolutionnaire pour entreprendre. Tu peux commencer par repérer un produit intéressant, étudier son marché, identifier ses fournisseurs et construire une offre autour.\n\n*Passe de la découverte à l'action.*\n\n**ACCÈDE AU GUIDE DÈS MAINTENANT**\n\n***24,90 € — Paiement unique***\n\nTéléchargement numérique après achat.\n\n*Les prix, marges et bénéfices présentés sont des estimations lorsqu'ils ne sont pas confirmés. Ils ne constituent pas une garantie de rentabilité. Vérifie les conditions fournisseurs et les coûts réels avant tout investissement.*",
+      "medias": [
+        "images/vente-guide-produits-innovants.webp"
+      ],
+      "fichiers": [
+        {
+          "nom": "Le Guide des Produits Innovants.pdf",
+          "chemin": "prive/produits/guide-produits-innovants/le-guide-des-produits-innovants.pdf"
+        }
+      ],
+      "limite_active": true,
+      "limite_total": 30,
+      "vendus": 2,
+      "texte_restant": "RESTANT",
+      "createur": true,
+      "texte_createur": "Rencontrez le créateur",
+      "question": true,
+      "texte_question": "Envoyer un message",
+      "seo_titre": "",
+      "seo_description": "Des idées de business clés en main : produits innovants, fournisseurs, prix et idées pour les commercialiser.",
+      "paiement_titre": "À qui devons-nous envoyer le fichier ?",
+      "paiement_nom": "Nom",
+      "paiement_email": "Adresse e-mail",
+      "paiement_newsletter": "Envoyez-moi par e-mail les actualités et les offres de professeurkennedy",
+      "paiement_bouton": "Payer",
+      "vente_active": false,
+      "paiement_renonciation": "Je souhaite recevoir le fichier immédiatement et je renonce à mon droit de rétractation.",
+      "succes_titre": "Merci pour votre soutien !",
+      "succes_message": "J'espère que ce Guide te rapprochera de tes objectifs ! ✨",
+      "succes_copie": "Une copie sera envoyée à :",
+      "succes_bouton": "Télécharger",
+      "email_objet": "Ton achat chez professeurkennedy !",
+      "email_merci": "Merci pour ta commande,",
+      "email_bouton": "Télécharger",
+      "email_titre_recap": "Récapitulatif de commande",
+      "email_titre_aide": "Besoin d'aide ?",
+      "email_aide": "Si tu as une question ou besoin d'aide avec ta commande, réponds simplement à cet e-mail."
+    },
+    {
+      "id": "30-business",
+      "visible": true,
+      "bientot": false,
+      "titre": "30 business à lancer avec moins de 100 €",
+      "prix": 14.9,
+      "prix_barre": 17.9,
+      "texte_reduction": "off",
+      "bouton": "Obtenir maintenant",
+      "description": "Obtiens mon Ebook dès maintenant !\n\n**30 BUSINESS À LANCER AVEC MOINS DE 100 €**\n\n*146 pages pour trouver une idée, savoir comment la lancer et passer concrètement à l'action — sans avoir besoin d'un gros capital.*\n\n**Tu veux lancer ton propre business, mais tu ne sais pas par où commencer ?**\n\nTu n'as peut-être pas des milliers d'euros à investir.\n\nTu n'as peut-être pas encore trouvé **LA bonne idée**.\n\nEt surtout, tu ne veux pas passer des semaines à regarder des vidéos et lire des articles sans jamais passer à l'action.\n\n**Ce guide a été conçu pour t'aider à passer de l'idée au premier pas concret.**\n\n---\n\n**💡 30 idées de business accessibles avec moins de 100 €**\n\nJ'ai sélectionné **30 idées de business** qui peuvent être lancées avec un budget limité.\n\nPour chaque idée, tu découvriras notamment :\n\n✓ Le principe du business\n✓ Le budget nécessaire pour commencer\n✓ Comment démarrer concrètement\n✓ Les premières étapes à suivre\n✓ Les outils et ressources utiles\n✓ Les points importants à connaître avant de te lancer\n\nL'objectif n'est pas simplement de te donner 30 idées.\n\n**L'objectif est de te permettre d'identifier celles qui correspondent le mieux à ta situation et de savoir quoi faire ensuite.**\n\n---\n\n**📕 CE QUE TU VAS TROUVER DANS LES 146 PAGES**\n\n**30 idées de business**\n\nUn large éventail d'idées accessibles avec un petit budget, pour t'aider à trouver une activité qui correspond à tes compétences, ton temps et tes objectifs.\n\n**30 fiches pratiques**\n\nPour chaque idée, tu disposes d'une fiche pratique pour transformer une simple idée en véritable projet.\n\n**✅ Une checklist de lancement**\n\nTu ne sais pas dans quel ordre faire les choses ?\n\nLa checklist t'aide à avancer étape par étape et à éviter de rester bloqué devant une page blanche.\n\n**🛠️ Des outils et ressources gratuits**\n\nPas besoin d'acheter immédiatement une multitude de logiciels ou de services.\n\nTu trouveras dans le guide des ressources et outils gratuits qui peuvent t'aider à commencer.\n\n---\n\n**POURQUOI CE GUIDE ?**\n\nParce qu'avoir une idée ne suffit pas.\n\nLe plus difficile est souvent de savoir :\n\n**Quoi choisir ?**\n\n**Par où commencer ?**\n\n**Combien investir ?**\n\n**Quels outils utiliser ?**\n\n**Comment trouver ses premiers clients ?**\n\nCe guide rassemble ces éléments au même endroit afin que tu puisses arrêter de chercher partout et commencer à construire ton projet.\n\n---\n\n**CE GUIDE EST FAIT POUR TOI SI…**\n\n✓ Tu veux créer ton premier business.\n\n✓ Tu disposes d'un petit budget.\n\n✓ Tu cherches une activité que tu peux commencer progressivement.\n\n✓ Tu veux découvrir plusieurs possibilités avant de choisir.\n\n✓ Tu veux passer de la réflexion à l'action.\n\n✓ Tu cherches des ressources concrètes plutôt que de la théorie.\n\n**Il n'est pas nécessaire d'avoir déjà créé une entreprise ou d'être un expert.**\n\nTu peux commencer avec ce que tu as aujourd'hui : **ton temps, tes compétences et un petit budget.**\n\n---\n\n**📖 146 PAGES POUR PASSER À L'ACTION**\n\nCe guide n'a pas été conçu pour être simplement lu puis oublié.\n\nTu peux l'utiliser comme un **carnet de travail** :\n\n**1.** Découvre les 30 idées.\n\n**2.** Identifie celles qui correspondent à ton profil.\n\n**3.** Compare leur budget et leur niveau de difficulté.\n\n**4.** Choisis une piste.\n\n**5.** Utilise la fiche pratique correspondante.\n\n**6.** Suis la checklist.\n\n**7.** Commence à construire ton projet.\n\n---\n\n**🎁 CE QUI EST INCLUS**\n\n**📕 L'ebook complet**\n\n**30 idées de business à lancer avec moins de 100 €**\n\n**146 pages** de contenu pratique.\n\n**📋 Les fiches pratiques**\n\nUne fiche dédiée à chacune des 30 idées.\n\n**✅ La checklist de lancement**\n\nPour structurer tes premières étapes.\n\n**🛠️ Les ressources et outils gratuits**\n\nPour commencer sans multiplier les dépenses.\n\n---\n\n**💰 COMBIEN COÛTE LE GUIDE ?**\n\nTu pourrais passer des heures à chercher des idées, comparer des outils et essayer de comprendre par où commencer.\n\nOu tu peux avoir **30 pistes réunies dans un seul guide**, avec les informations nécessaires pour commencer à étudier celles qui t'intéressent.\n\n**17,90 €**\n\n**Paiement unique — accès immédiat au guide**\n\n**👉 JE VEUX DÉCOUVRIR LES 30 IDÉES**\n\n*Téléchargement numérique. Aucun produit physique ne sera envoyé.*\n\n---\n\n**❓ QUESTIONS FRÉQUENTES**\n\n**Est-ce que je dois avoir 100 € pour commencer ?**\n\nNon.\n\nLe guide présente des idées pouvant être lancées avec un budget inférieur à 100 €. Certaines peuvent nécessiter moins que cela, selon la manière dont tu décides de les mettre en œuvre.\n\n**Est-ce que ce guide garantit que je vais gagner de l'argent ?**\n\nNon.\n\nAucun business ne peut garantir des revenus. Les résultats dépendent notamment de ton idée, de ton exécution, de ton marché, de ton investissement en temps et de nombreux autres facteurs.\n\nLe guide a pour objectif de t'aider à **identifier des opportunités et à passer à l'action**, pas de promettre un revenu.\n\n**Est-ce adapté aux débutants ?**\n\nOui.\n\nLe guide a été pensé pour quelqu'un qui souhaite découvrir différentes possibilités et comprendre les premières étapes nécessaires pour lancer un projet.\n\n**Combien de pages fait l'ebook ?**\n\nLe guide contient **146 pages**.\n\n**Comment vais-je recevoir l'ebook ?**\n\nAprès ton achat, tu recevras immédiatement les instructions nécessaires pour accéder à ton ebook au format numérique.\n\n**Est-ce un livre théorique ?**\n\nNon.\n\nLe guide contient **30 idées, 30 fiches pratiques, une checklist de lancement ainsi que des ressources et outils gratuits** pour t'aider à passer de l'idée à l'action.\n\n---\n\n**🚀 TU N'AS PAS BESOIN D'AVOIR TOUT FIGURÉ AVANT DE COMMENCER.**\n\nTu as peut-être déjà pensé :\n\n« J'aimerais lancer un business, mais je ne sais pas lequel. »\n\nCommence par explorer les possibilités.\n\nTrouve une idée qui correspond à tes compétences, ton temps et ton budget.\n\nPuis fais le premier pas.\n\n**📕 30 IDÉES DE BUSINESS À LANCER AVEC MOINS DE 100 €**\n\n**146 pages • 30 fiches pratiques • Checklist • Outils et ressources gratuits**\n\n**👉 JE VEUX MON GUIDE**\n\n**17,90 € — Accès immédiat**",
+      "medias": [
+        "images/vente-30-business.webp"
+      ],
+      "fichiers": [
+        {
+          "nom": "30 business à lancer avec moins de 100€.pdf",
+          "chemin": "prive/produits/30-business/30-business-a-lancer-avec-moins-de-100.pdf"
+        }
+      ],
+      "limite_active": false,
+      "limite_total": 30,
+      "vendus": 1,
+      "texte_restant": "RESTANT",
+      "createur": true,
+      "texte_createur": "Rencontrez le créateur",
+      "question": true,
+      "texte_question": "Envoyer un message",
+      "seo_titre": "",
+      "seo_description": "146 pages pour trouver une idée de business, savoir comment la lancer et passer à l'action avec moins de 100 €.",
+      "paiement_titre": "À qui devons-nous envoyer le fichier ?",
+      "paiement_nom": "Nom",
+      "paiement_email": "Adresse e-mail",
+      "paiement_newsletter": "Envoyez-moi par e-mail les actualités et les offres de professeurkennedy",
+      "paiement_bouton": "Payer",
+      "vente_active": false,
+      "paiement_renonciation": "Je souhaite recevoir le fichier immédiatement et je renonce à mon droit de rétractation.",
+      "succes_titre": "Merci pour votre soutien !",
+      "succes_message": "J'espère que ce guide te rapprochera de tes objectifs ! ✨",
+      "succes_copie": "Une copie sera envoyée à :",
+      "succes_bouton": "Télécharger",
+      "email_objet": "Ton achat chez professeurkennedy !",
+      "email_merci": "Merci pour ta commande,",
+      "email_bouton": "Télécharger",
+      "email_titre_recap": "Récapitulatif de commande",
+      "email_titre_aide": "Besoin d'aide ?",
+      "email_aide": "Si tu as une question ou besoin d'aide avec ta commande, réponds simplement à cet e-mail."
+    }
+  ]
+}
