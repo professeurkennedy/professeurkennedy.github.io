@@ -95,7 +95,7 @@
       "paiement_email": "Adresse e-mail",
       "paiement_newsletter": "Envoyez-moi par e-mail les actualités et les offres de professeurkennedy",
       "paiement_bouton": "Payer",
-      "vente_active": false,
+      "vente_active": true,
       "paiement_renonciation": "Je souhaite recevoir le fichier immédiatement et je renonce à mon droit de rétractation.",
       "succes_titre": "Merci pour votre soutien !",
       "succes_message": "J'espère que ce guide te rapprochera de tes objectifs ! ✨",
