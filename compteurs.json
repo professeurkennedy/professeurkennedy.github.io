@@ -1,0 +1,8 @@
+{
+  "maj": "2026-12-19T05:54:33+00:00",
+  "reseaux": {},
+  "erreurs": [
+    "YouTube : clé YOUTUBE_API_KEY ou identifiant de chaîne manquant",
+    "Facebook/Instagram : jeton META_PAGE_TOKEN ou identifiant de page manquant"
+  ]
+}
