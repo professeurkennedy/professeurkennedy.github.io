@@ -133,6 +133,14 @@
       "animation": ""
     },
     {
+      "type": "contact",
+      "visible": true,
+      "titre": "Me contacter (uniquement collab pro)",
+      "formspree": "",
+      "email": "tiktokyfuwant@gmail.com",
+      "animation": ""
+    },
+    {
       "type": "compteurs",
       "visible": true,
       "elements": [
@@ -157,14 +165,6 @@
           "lien": "https://www.youtube.com/@ProfesseurKennedy"
         }
       ],
-      "animation": ""
-    },
-    {
-      "type": "contact",
-      "visible": false,
-      "titre": "Me contacter",
-      "formspree": "",
-      "email": "tiktokyfuwant@gmail.com",
       "animation": ""
     }
   ]
