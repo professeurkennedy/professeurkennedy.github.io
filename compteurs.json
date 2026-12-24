@@ -1,6 +1,10 @@
 {
-  "maj": "2026-12-23T06:06:08+00:00",
-  "reseaux": {},
+  "maj": "2026-12-24T02:28:17+00:00",
+  "reseaux": {
+    "instagram": 8886,
+    "facebook": 62148,
+    "youtube": 27200
+  },
   "erreurs": [
     "YouTube : clé YOUTUBE_API_KEY ou identifiant de chaîne manquant",
     "Facebook/Instagram : jeton META_PAGE_TOKEN ou identifiant de page manquant"
