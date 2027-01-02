@@ -1,9 +1,9 @@
 {
-  "maj": "2027-01-02T05:59:13+00:00",
+  "maj": "2027-01-02T11:52:43+00:00",
   "reseaux": {
-    "instagram": 8996,
-    "facebook": 62789,
-    "youtube": 27600
+    "instagram": 9000,
+    "facebook": 62868,
+    "youtube": 27700
   },
   "erreurs": [
     "YouTube : clé YOUTUBE_API_KEY ou identifiant de chaîne manquant",
